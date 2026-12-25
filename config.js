@@ -67,8 +67,8 @@ const CONFIG = {
   accounts: {
     groom: [
       { role: "신랑", name: "구모세", bank: "국민은행", number: "636102-01-354394" },
-      { role: "아버지", name: "구대규", bank: "OO은행", number: "000-000-000000" },
-      { role: "어머니", name: "김혜숙", bank: "OO은행", number: "000-000-000000" }
+      { role: "아버지", name: "구대규", bank: "새마을금고", number: "9003-3107-0923-3" },
+      { role: "어머니", name: "김혜숙", bank: "기업은행", number: "425-003393-01-016" }
     ],
     bride: [
       { role: "신부", name: "노명랑", bank: "OO은행", number: "000-000-000000" },
