@@ -72,8 +72,8 @@ const CONFIG = {
     ],
     bride: [
       { role: "신부", name: "노명랑", bank: "카카오뱅크", number: "3333193194383" },
-      { role: "아버지", name: "노표숙", bank: "국민은행", number: "608-20-116451" },
-      { role: "어머니", name: "한천숙", bank: "SC제일은행", number: "462225-88-112126" }
+      { role: "아버지", name: "노표숙", bank: "국민은행", number: "462225-88-112126" },
+      { role: "어머니", name: "한천숙", bank: "SC제일은행", number: "608-20-116451" }
     ]
   },
 
